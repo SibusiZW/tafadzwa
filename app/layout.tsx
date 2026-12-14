@@ -18,6 +18,9 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Tafadzwa Sibanda — AI Agents & Websites",
   description: "Tafadzwa Sibanda creates AI agents and websites for businesses.",
+  icons: {
+    icon: '/ts-logo.svg'
+  }
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
