@@ -20,15 +20,12 @@ export default function Home() {
               I create AI agents and websites that help businesses do more with less friction.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
-              <Button variant="dark" disabled aria-describedby="resume-note">Download Resume <ArrowDown aria-hidden="true" size={18} /></Button>
+              <Button variant="dark" aria-describedby="resume-note">Download Resume <ArrowDown aria-hidden="true" size={18} /></Button>
               <ButtonLink href="/projects" variant="light">See my work <ArrowUpRight aria-hidden="true" size={18} /></ButtonLink>
             </div>
-            <p id="resume-note" className="mt-4 max-w-sm text-xs font-bold text-white">Resume file coming soon. The download button will work once it’s added.</p>
+            
           </div>
           <div className="relative mx-auto w-full max-w-md lg:justify-self-end">
-            <div className="absolute -right-3 -top-3 z-10 grid size-16 place-items-center border-2 border-[var(--ink)] bg-[var(--sky)] text-[var(--ink)] shadow-[4px_4px_0_var(--ink)] sm:-right-5 sm:-top-5 sm:size-20" aria-hidden="true">
-              <Sparkles size={28} strokeWidth={2.5} />
-            </div>
             <div className="overflow-hidden border-[3px] border-[var(--ink)] bg-[var(--cream)] shadow-[10px_10px_0_var(--ink)] sm:shadow-[14px_14px_0_var(--ink)]">
               <Image src="/me.png" alt="Portrait of Tafadzwa Sibanda" width={900} height={1100} priority className="aspect-[4/5] w-full object-cover" />
               <div className="flex items-center justify-between border-t-[3px] border-[var(--ink)] px-4 py-3 text-xs font-black uppercase tracking-widest text-[var(--ink)] sm:px-5">

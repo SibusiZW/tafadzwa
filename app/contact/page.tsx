@@ -3,9 +3,9 @@ import { SiteFrame } from "@/components/site-frame";
 import { GitHubMark, InstagramMark, LinkedInMark } from "@/components/social-icons";
 
 const socialLinks = [
-  { label: "Instagram", href: "https://instagram.com/YOUR_USERNAME", handle: "@YOUR_USERNAME", icon: InstagramMark },
-  { label: "LinkedIn", href: "https://linkedin.com/in/YOUR_USERNAME", handle: "linkedin.com/in/YOUR_USERNAME", icon: LinkedInMark },
-  { label: "GitHub", href: "https://github.com/YOUR_USERNAME", handle: "github.com/YOUR_USERNAME", icon: GitHubMark },
+  { label: "Instagram", href: "https://www.instagram.com/tafadzwa.exe/", handle: "@tafadzwa.exe", icon: InstagramMark },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/tafadzwa-sibanda-6a1a2a369/", handle: "linkedin.com/in/tafadzwa-sibanda-6a1a2a369/", icon: LinkedInMark },
+  { label: "GitHub", href: "https://github.com/SibusiZW", handle: "github.com/SibusiZW", icon: GitHubMark },
 ];
 
 export default function ContactPage() {
@@ -30,7 +30,7 @@ export default function ContactPage() {
                 </li>
               ))}
             </ul>
-            <p className="mt-4 border-t-2 border-[var(--ink)] pt-4 text-xs font-bold leading-relaxed text-[var(--blue)]">Social profile addresses are placeholders. Replace YOUR_USERNAME with the correct account name.</p>
+            
           </div>
         </div>
       </section>
