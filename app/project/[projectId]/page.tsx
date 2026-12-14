@@ -25,7 +25,7 @@ export default async function ProjectPage({ params }: PageProps<"/project/[proje
             <h1 className="mt-7 max-w-4xl text-4xl font-black uppercase leading-[0.9] tracking-[-0.05em] text-[var(--ink)] sm:text-7xl">{project.title}<span className="text-[var(--red)]">.</span></h1>
             <p className="mt-7 max-w-2xl text-lg leading-relaxed text-[var(--blue)]">{project.description}</p>
             <div className="mt-9 flex flex-wrap gap-4">
-              <ButtonLink href="https://github.com/YOUR_USERNAME/YOUR_REPOSITORY" target="_blank" rel="noreferrer" variant="dark"><GitHubMark className="size-[18px]" /> GitHub repository <ArrowUpRight aria-hidden="true" size={16} /></ButtonLink>
+              <ButtonLink href={project.githubRepo} target="_blank" rel="noreferrer" variant="dark"><GitHubMark className="size-[18px]" /> GitHub repository <ArrowUpRight aria-hidden="true" size={16} /></ButtonLink>
             </div>
             
           </div>

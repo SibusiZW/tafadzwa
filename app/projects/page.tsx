@@ -33,7 +33,7 @@ export default function ProjectsPage() {
               </Link>
             ))}
           </div>
-          <p className="mt-6 text-xs font-bold text-[var(--blue)]">Starter entries: replace the titles and descriptions with real project details.</p>
+          
         </div>
       </section>
     </SiteFrame>
